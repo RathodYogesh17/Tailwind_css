@@ -1,0 +1,193 @@
+<!doctype html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="./output.css" rel="stylesheet">
+  <link rel="stylesheet" href="../fonts/roboto/stylesheet.css">
+  <style>
+    body {
+      position: relative;
+      font-family: 'Roboto Condensed';
+      scroll-behavior: smooth !important;
+    }
+
+    :root {
+      --black-2: #001f00;
+      --sukupay-green: #90ff00;
+      --white: white;
+      --dark-slate-grey: #3b414563;
+      --grey: #848484;
+      --dark-green: #083108;
+      --lawn-green: #77f94c;
+      --lime: #01fe43;
+      --lime-green: #22b71e;
+      --black3: #252525;
+      --navigation-items: #fff8f8;
+    }
+
+    .nav-menu {
+      box-shadow: 0 0 80px 16px rgba(0, 0, 0, .05);
+    }
+
+    .line , .services h2{
+      background-image: linear-gradient(241deg, var(--black-2), var(--dark-green) 36%, #64d740 100%, var(--lawn-green));
+      text-transform: uppercase;
+      -webkit-text-fill-color: transparent;
+      -webkit-background-clip: text;
+
+    }
+    .blog-box {
+      background-image: url(../img/green-card.webp);
+    }
+    .button-primary-fill{
+      background-image: linear-gradient(90deg, #77f94c, #22b71e);
+    }
+
+    
+  </style>
+
+  <!-- https://www.suku.world/ -->
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container mx-auto  py-5 sticky top-0 ">
+      <nav class="flex justify-between items-center px-4">
+        <div class="logo">
+          <a href="javascript"><img src="../img/logo.svg" alt="" class="size-24"></a>
+
+        </div>
+        <div class="navbar nav-menu  gap-5 rounded-[80px] px-[60px]">
+          <ul class="flex gap-7 py-4 px-12">
+            <li class="gap-2 text-[#3b414563] p-3 text-[17px] leading-5 font-bold duration-500 cursor-pointer hover:text-[#12e148]"><a
+                href="#home">Home</a></li>
+            <li class="gap-2 text-[#3b414563] p-3 text-[17px] leading-5 font-bold duration-500 cursor-pointer hover:text-[#12e148]"><a
+                href="#about">About</a></li>
+            <li class="gap-2 text-[#3b414563] p-3 text-[17px] leading-5 font-bold duration-500 cursor-pointer hover:text-[#12e148]"><a
+                href="#services">Services</a></li>
+            <li class="gap-2 text-[#3b414563] p-3 text-[17px] leading-5 font-bold duration-500 cursor-pointer hover:text-[#12e148]"><a
+                href="#blog">Blog</a></li>
+            <li class="gap-2 text-[#3b414563] p-3 text-[17px] leading-5 font-bold duration-500 cursor-pointer hover:text-[#12e148]"><a
+                href="javascript:void(0)"></a>Contact us</li>
+          </ul>
+
+
+        </div>
+        <div class="nav-icon flex justify-center gap-5">
+          <a href="javascript:void(0)" class="duration-500 text-[#252525] p-2"><img src="../img/twitter.png" alt=""
+              class="size-7"></a>
+          <a href="javascript:void(0)" class="duration-500 text-[#252525] p-2"><img src="../img/comment-check.png"
+              alt="" class="size-7"></a>
+          <a href="javascript:void(0)" class="duration-500 text-[#252525] p-2"><img src="../img/telegram.png" alt=""
+              class="size-7"></a>
+
+        </div>
+      </nav>
+    </div>
+  </header>
+
+
+  <!-- -- BANNER -- -->
+
+  <section class="banner" id="home" >
+    <div class="container mx-auto mt-10 py-10">
+      <div class="banner-title text-center">
+        <h1 class="line text-[140px] font-bold w-[80%] mx-auto tracking-tight leading-[140px] mb-5">EASY TO USE WEB3 TOOLS.<h1>
+      </div>
+      <div class="banner-inner grid grid-cols-2 w-[96%] mx-auto" >
+        <div class="banner-img  text-center  ps-10">
+          <video width="100%" autoplay="" loop="" muted="" playsinline="" disableremoteplayback="" class="size-5/6">
+            <source src="https://resources.suku.world/SukuVideos/sphere.mp4" type="video/mp4; codecs=&quot;hvc1&quot;">
+            <source src="https://resources.suku.world/SukuVideos/sphere.webm" type="video/webm">
+          </video>
+
+        </div>
+        <div class="banner-content text-left  px-20">
+          <p class="hero-paragraph  text-[#001f00] mt-16 mb-8  text-[18px] leading-10">Our solutions
+            are designed for everyday users, completely transforming the web3 experience to be more accessible, faster,
+            and simpler to use, for everyone.</p>
+          <div class="button-text w-2/6 py-7 text-[#fff] text-[19px] leading-5 relative bottom-[2px] right-[-5px]">
+            <a href="javascript:void(0)"
+              class="button-primary-fill text-center top-0 left-0 bottom-[-5px] right-0 rounded-[80px] py-[18px] me-0 absolute font-bold">
+              Discover Suku</a>
+          </div>
+        </div>
+      </div>
+  </section>
+
+  <!-- -- ABOUT -- -->
+  <section class="About  bg-[#fff8f8]" id="about">
+    <div class="container mx-auto">
+      <div class="about py-10 grid grid-cols-2 items-center">
+        <div class="about-img ms-10 order-last">
+          <img src="../img/about-img.png" alt="">
+
+        </div>
+        <div class="about-content ms-10 ">
+          <h2 class="text-[60px] text-[#001f00] font-bold leading-[60px] mb-8">It’s all about solving real problems</h2>
+          <p class="text-[#3b414563] leading-[40px] text-[20px]">While inspired by web3 principles and built on crypto
+            tech, we focus on solving real problems that normal people have. We are all about making the world more
+            connected, and free.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- -- SERVICES -- -->
+  <section class="services" id="services">
+    <div class="container mx-auto py-10">
+      
+      <div class="services-title w-[60%] mx-auto ">
+          <h2 class="text-center text-[90px] font-bold leading-[100px] tracking-tight">welcome to our products</h2>
+      </div>
+    </div>
+    <div class="services-img">
+      <img src="../img/www.suku.world_.png" alt="">
+    </div>
+  </section>
+
+
+  <!-- -- BOLG -- -->
+  <section class="blog  bg-[#fff8f8]" id="blog">
+    <div class="container mx-auto">
+      <div class="blog-title">
+
+      </div>
+      <div class="bolg-inner grid grid-cols-2 w-[90%] mx-auto items-center">
+        <div class="blog-content w-[90%] mx-5">
+          <img src="../img/wallet.png" alt="">
+          <h3 class="text-[70px] font-bold tracking-1 leading-[70px] my-7">The Web3 Wallet for social media</h3>
+          <p class="text-[24px] leading-8">
+          Receive and send funds instantly, including to those who haven't set up a wallet yet.
+          <span class="text-[#22b71e] font-semibold"> Your Twitter handle is now your crypto address.</span></p>
+          <h6 class="text-[16px] my-7">The Suku Wallet is still in beta. Please use it at your own risk.</h6>
+          <div class="button-text w-2/6 py-7 text-[#fff] text-[19px] leading-5 relative bottom-[2px] right-[-5px]">
+            <a href="javascript:void(0)"
+              class="button-primary-fill text-center top-0 left-0 bottom-[-5px] right-0 rounded-[80px] py-[18px] me-0 absolute font-bold">
+              Try It Now</a>
+          </div>
+        </div>
+        <div class="bolg-img relative ms-16">
+          <img src="../img/circle.webp" alt="" class="absolute top-[10px] left-0 size-36">
+          <img src="../img/ring.webp" alt="" class="absolute bottom-0 right-0 size-48">
+          <div class="blog-box m-5 mb-10 py-[100px] rounded-[80px]" >
+          <video width="100%" autoplay="" loop="" muted="" playsinline="" disableremoteplayback="" class="size-96 ps-[100px]">
+            <source src="https://resources.suku.world/SukuVideos/1b.mp4" type="video/mp4; codecs=&quot;hvc1&quot;">
+            <source src="https://resources.suku.world/SukuVideos/1b.webm" type="video/webm">
+            </video>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+
+</body>
+
+</html>
